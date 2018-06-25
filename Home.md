@@ -19,8 +19,6 @@ This exporter can be used to collect metrics from one or more EclipseLink Sessio
  <pre>
  Session session = ((JpaEntityManager)entityManager.getDelegate()).getSession();
  </pre>
-
- @author Viktoriia Bakalova (based on HibernateStatisticsCollector from Christian Kaltepoth);
  </p>
 
 
